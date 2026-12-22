@@ -4,9 +4,12 @@ font-family: 'Courier New', Courier, monospace;
 color:whitesmoke
 }
 
+p{
+    margin-left: 10px;
+}
+
 body {
     background-color: #3a2d42;
-    margin-left: 10px;
 }
 
 .main-header{
