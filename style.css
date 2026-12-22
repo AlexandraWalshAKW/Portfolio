@@ -1,0 +1,18 @@
+
+h1, h2, p, li, a {
+font-family: 'Courier New', Courier, monospace;
+color:whitesmoke
+}
+
+body {
+    background-color: black;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+    font-size: 0.9rem;
+    color: #aaa;
+}
