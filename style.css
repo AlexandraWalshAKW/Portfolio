@@ -5,7 +5,15 @@ color:whitesmoke
 }
 
 body {
+    background-color: slategrey;
+}
+
+.main-header{
     background-color: black;
+}
+
+.main-header-text{
+    color:white;
 }
 
 .footer-bottom {
