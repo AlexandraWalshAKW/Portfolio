@@ -5,11 +5,15 @@ color:whitesmoke
 }
 
 body {
-    background-color: slategrey;
+    background-color: #3a2d42;
 }
 
 .main-header{
     background-color: black;
+    margin-top: 20px;
+    margin-left: 10px;
+    padding: 15px;
+    border-radius: 15px;
 }
 
 .main-header-text{
@@ -23,4 +27,5 @@ body {
     border-top: 1px solid #444;
     font-size: 0.9rem;
     color: #aaa;
+     background-color: black;
 }
